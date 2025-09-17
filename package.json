@@ -1,0 +1,29 @@
+{
+	"name": "task-mcp-server",
+	"version": "1.0.0",
+	"description": "A Model Context Protocol (MCP) server for task management that provides AI assistants with task creation, listing, and status update capabilities.",
+	"type": "module",
+	"main": "dist/server.js",
+	"scripts": {
+		"build": "tsc",
+		"start": "node dist/server.js"
+	},
+	"keywords": [
+		"mcp",
+		"model-context-protocol",
+		"task-management",
+		"ai",
+		"claude",
+		"docker"
+	],
+	"license": "ISC",
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "^1.18.0",
+		"zod": "^3.25.76"
+	},
+	"devDependencies": {
+		"@types/node": "^24.5.1",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.9.2"
+	}
+}
